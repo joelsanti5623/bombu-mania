@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bombu-mania | Dulces Artesanales</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <canvas id="fondo-particulas"></canvas>
+<div id="fondo-dulces"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">Bombu-mania</div>
+    <nav class="nav">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#pedido">Pedidos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+<!-- HERO -->
+<section class="hero">
+  <video autoplay muted loop playsinline class="video-logo">
+    <source src="videos/logo.mp4" type="video/mp4">
+  </video>
+  <h1>bombombunes que enamoran 🍬</h1>
+  <p>Bon Bon Bum en presentación especial, ideal para regalar</p>
+  <a href="#catalogo" class="btn">Ver catálogo</a>
+</section>
+
+  <!-- CATÁLOGO -->
+  <section id="catalogo" class="catalogo">
+    <h2>Nuestros productos</h2>
+    <div class="grid-productos">
+
+      <div class="card-producto">
+        <img src="img/producto1.png" alt="Mania-bum Ramo">
+        <h3>Ramo de bombones</h3>
+        <p>Ramo de 6 unidades con moño</p>
+        <span class="precio">$15.000</span>
+        <button class="btn-agregar" data-producto="Ramo de bombones" data-precio="15000">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto2.png" alt="Mania-bum caja especial">
+        <h3>caja especial</h3>
+        <p>caja de 12 unidades para regalo</p>
+        <span class="precio">$25.000</span>
+        <button class="btn-agregar" data-producto="caja especial" data-precio="25000">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto3.png" alt="Mania-bum Caja Fiesta">
+        <h3>Caja Fiesta</h3>
+        <p>36 unidades surtidas, ideal para eventos y piñatas</p>
+        <span class="precio">$43.000</span>
+        <button class="btn-agregar" data-producto="Caja Fiesta" data-precio="43000">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto4.png" alt="Mania-bum Caja Sorpresa">
+        <h3>Caja Sorpresa</h3>
+        <p>8 unidades de sabores surtidos al azar</p>
+        <span class="precio">$10.000</span>
+        <button class="btn-agregar" data-producto="Caja Sorpresa" data-precio="10000">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto5.png" alt="Mania-bum Piña">
+        <h3>Piña</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Piña (x24)" data-precio="28800">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto6.png" alt="Mania-bum Coco">
+        <h3>Coco</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Coco (x24)" data-precio="28800">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto7.png" alt="Mania-bum Uva">
+        <h3>Uva</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Uva (x24)" data-precio="28800">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto8.png" alt="Mania-bum Guanabana">
+        <h3>Guanábana</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Guanabana (x24)" data-precio="28800">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto9.png" alt="Mania-bum Mango picante">
+        <h3>Mango picante</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Mango picante (x24)" data-precio="28800">Agregar</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="img/producto10.png" alt="Mania-bum Tamarindo picante">
+        <h3>Tamarindo picante</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Tamarindo picante (x24)" data-precio="28800">Agregar</button>
+      </div> 
+
+      <div class="card-producto">
+        <img src="img/producto11.png" alt="Mania-bum Artesanal clasico">
+        <h3>Clásico Artesanal</h3>
+        <p>Paquete x24 unidades</p>
+        <span class="precio">$28.800</span>
+        <button class="btn-agregar" data-producto="Clásico Artesanal (x24)" data-precio="28800">Agregar</button>
+      </div>
+
+     <div class="card-producto card-ancha">
+        <img src="img/producto12.png" alt="Mania-bom Personaliza tu pedido">
+        <div class="contenido-personalizado">
+          <h3>Personaliza tu pedido</h3>
+          <p>Elige la cantidad y escribe los sabores que quieras</p>
+          <input type="text" id="sabores-personalizados" placeholder="Ej: 3 piña, 3 coco, 4 guanábana" class="input-sabores">
+          <span class="precio">$1.200 c/u</span>
+          <button class="btn-agregar" id="btn-agregar-personalizado" data-precio="1200">Agregar</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PEDIDO -->
+  <section id="pedido" class="pedido">
+    <h2>Haz tu pedido</h2>
+
+    <div class="carrito">
+      <h3>Tu pedido</h3>
+      <ul id="lista-carrito">
+        <!-- Aqui se van a ir agregando los productos con JS -->
+      </ul>
+      <p>Total: $<span id="total-carrito">0</span></p>
+    </div>
+
+    <form id="form-pedido">
+      <input type="text" id="nombre-cliente" placeholder="tu nombre" required>
+      <input type="text" id="direccion-cliente" placeholder="direccion de entrega" required>
+      <textarea id="notas-cliente" placeholder="notas adicionales (opcional)"></textarea>
+      <button type="submit" class="btn">Enviar pedido</button>
+    </form>
+  </section>
+
+  <!-- CONSULTAR ESTADO -->
+<section id="consultar" class="consultar">
+  <h2>Consulta el estado de tu pedido</h2>
+  <div class="consultar-caja">
+    <input type="text" id="input-codigo" placeholder="Ej: BM-4521">
+    <button id="btn-consultar" class="btn">Consultar</button>
+  </div>
+  <div id="resultado-consulta" class="resultado-consulta"></div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto" class="footer">
+  <p>© 2026 Bombu-mania. Todos los derechos reservados.</p>
+  <button id="btn-admin" class="btn-admin">Panel administrador</button>
+</footer>
+
+<!-- MODAL CONTRASEÑA -->
+<div id="modal-password" class="modal oculto">
+  <div class="modal-contenido">
+    <h3>Acceso administrador</h3>
+    <input type="password" id="input-password" placeholder="Contraseña">
+    <button id="btn-confirmar-password" class="btn">Entrar</button>
+    <p id="error-password" class="error-password"></p>
+  </div>
+</div>
+
+<!-- PANEL ADMIN -->
+<div id="panel-admin" class="modal oculto">
+  <div class="modal-contenido panel-grande">
+    <h3>Panel administrador</h3>
+    <button id="btn-cerrar-admin" class="btn-cerrar">Cerrar</button>
+
+    <div class="admin-resumen">
+      <div class="admin-card">
+        <p>Ingresos totales</p>
+        <span id="total-ingresos">$0</span>
+      </div>
+      <div class="admin-card">
+        <p>Gastos totales</p>
+        <span id="total-gastos">$0</span>
+      </div>
+      <div class="admin-card">
+        <p>Ganancia</p>
+        <span id="total-ganancia">$0</span>
+      </div>
+    </div>
+
+    <h4>Ventas por día</h4>
+    <canvas id="grafica-ventas"></canvas>
+
+    <h4>Agregar gasto</h4>
+    <div class="form-gasto">
+      <input type="text" id="nombre-gasto" placeholder="Descripción (ej: empaques)">
+      <input type="number" id="valor-gasto" placeholder="Valor">
+      <button id="btn-agregar-gasto" class="btn">Agregar gasto</button>
+    </div>
+
+    <h4>Historial de gastos</h4>
+    <ul id="lista-gastos"></ul>
+
+    <h4>Historial de pedidos</h4>
+    <ul id="lista-pedidos"></ul>
+  </div>
+</div>
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a href="https://wa.me/573244212293" target="_blank" class="whatsapp-flotante">
+  💬
+</a>
+
+<canvas id="cursor-canvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
